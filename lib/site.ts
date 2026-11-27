@@ -48,7 +48,7 @@ export const rooms = [
     description:
       "A panoramic suite with wraparound views, a soaking tub, and bespoke linens.",
     rate: "From $480/night",
-    image: "/images/horizon_suite.png",
+    image: "/images/horizon_suite.webp",
     details: ["King bed", "Private terrace", "Ocean view"],
   },
   {
@@ -57,7 +57,7 @@ export const rooms = [
     description:
       "Two-bedroom residence with open living, curated art, and indoor-outdoor flow.",
     rate: "From $720/night",
-    image: "/images/Cove_Residence.png",
+    image: "/images/Cove_Residence.webp",
     details: ["Two suites", "Chef-ready pantry", "Plunge pool"],
   },
   {
@@ -66,7 +66,7 @@ export const rooms = [
     description:
       "A serene retreat wrapped in tropical gardens, ideal for slow mornings.",
     rate: "From $390/night",
-    image: "/images/Garden_Pavilion.png",
+    image: "/images/Garden_Pavilion.webp",
     details: ["Queen bed", "Garden lounge", "Outdoor shower"],
   },
 ];
@@ -83,12 +83,12 @@ export const amenities = [
 ];
 
 export const galleryImages = [
-  { src: "/images/experiences/villa-exterior-sunlit.png", alt: "Sunlit villa exterior" },
-  { src: "/images/experiences/infinity-pool-dusk.png", alt: "Infinity pool at dusk" },
-  { src: "/images/experiences/elegant-dining.png", alt: "Elegant dining setting" },
-  { src: "/images/experiences/oceanfront-suite.png", alt: "Oceanfront suite interior" },
-  { src: "/images/experiences/spa-wellness-pavilion.png", alt: "Spa and wellness pavilion" },
-  { src: "/images/experiences/Panoramic-villa-view.png", alt: "Panoramic villa view" },
+  { src: "/images/experiences/villa-exterior-sunlit.webp", alt: "Sunlit villa exterior" },
+  { src: "/images/experiences/infinity-pool-dusk.webp", alt: "Infinity pool at dusk" },
+  { src: "/images/experiences/elegant-dining.webp", alt: "Elegant dining setting" },
+  { src: "/images/experiences/oceanfront-suite.webp", alt: "Oceanfront suite interior" },
+  { src: "/images/experiences/spa-wellness-pavilion.webp", alt: "Spa and wellness pavilion" },
+  { src: "/images/experiences/Panoramic-villa-view.webp", alt: "Panoramic villa view" },
 ];
 
 export const locationHighlights = [

@@ -15,7 +15,7 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative h-[60vh] w-full overflow-hidden">
         <Image
-          src="/images/about-hero.png"
+          src="/images/about-hero.webp"
           alt="Azure Dunes Villa"
           fill
           className="object-cover object-bottom" // Aligned to bottom
@@ -80,7 +80,7 @@ export default function AboutPage() {
 
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[40px] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.05)] border border-[#e2d1a8]/30 fade-up [animation-delay:200ms] md:rounded-[48px]">
             <Image
-              src="/images/experiences/elegant-dining.png"
+              src="/images/experiences/elegant-dining.webp"
               alt="Villa Experience"
               fill
               className="object-cover"

@@ -16,7 +16,7 @@ export default function RoomsPage() {
       {/* Hero Section */}
       <section className="relative h-[60vh] w-full overflow-hidden">
         <Image
-          src="/images/rooms-hero.png" // Updated image
+          src="/images/rooms-hero.webp" // Updated image
           alt="Luxury Accommodations"
           fill
           className="object-cover"

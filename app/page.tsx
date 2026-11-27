@@ -22,7 +22,7 @@ export default function Home() {
       <Hero
         title="A private coastal sanctuary."
         subtitle="Experience the perfect blend of modern luxury and serene coastal living. Our villa offers curated experiences, panoramic ocean views, and the ultimate in privacy."
-        imageSrc="/images/hero-1.png"
+        imageSrc="/images/hero-1.webp"
         ctaLabel="Explore Our Villa"
         ctaHref="/about"
         secondaryLabel="View Rooms"

@@ -14,7 +14,7 @@ export default function LocationPage() {
       {/* Hero Section */}
       <section className="relative h-[60vh] w-full overflow-hidden">
         <Image
-          src="/images/location-hero.png"
+          src="/images/location-hero.webp"
           alt="Coastal View"
           fill
           className="object-cover"
@@ -66,7 +66,7 @@ export default function LocationPage() {
           <div className="space-y-8">
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[48px] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.05)] border border-[#e2d1a8]/30 fade-up [animation-delay:200ms]">
               <Image
-                src="/images/experiences/villa-exterior-sunlit.png"
+                src="/images/experiences/villa-exterior-sunlit.webp"
                 alt="Villa Exterior"
                 fill
                 className="object-cover"

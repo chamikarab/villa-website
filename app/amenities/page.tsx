@@ -14,7 +14,7 @@ export default function AmenitiesPage() {
       {/* Hero Section */}
       <section className="relative h-[60vh] w-full overflow-hidden">
         <Image
-          src="/images/amenities-hero.png"
+          src="/images/amenities-hero.webp"
           alt="Luxury Amenities"
           fill
           className="object-cover"
@@ -64,7 +64,7 @@ export default function AmenitiesPage() {
           <div className="space-y-8">
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[48px] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.05)] border border-[#e2d1a8]/30 fade-up [animation-delay:200ms]">
               <Image
-                src="/images/experiences/infinity-pool-dusk.png"
+                src="/images/experiences/infinity-pool-dusk.webp"
                 alt="Infinity Pool"
                 fill
                 className="object-cover"

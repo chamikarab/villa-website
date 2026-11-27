@@ -20,11 +20,11 @@ export const rooms: Room[] = [
     shortDescription: "A panoramic suite with wraparound views, a soaking tub, and bespoke linens.",
     longDescription: "The Horizon Suite is our premier accommodation, offering an unparalleled immersive experience of the Indian Ocean. Designed with floor-to-ceiling windows and a private wraparound terrace, this suite captures every sunset in breathtaking detail. The interiors feature hand-carved teak furniture, artisanal light fixtures, and a spa-inspired bathroom with a deep soaking tub overlooking the horizon.",
     rate: "From $480/night",
-    image: "/images/horizon_suite.png",
+    image: "/images/horizon_suite.webp",
     gallery: [
-      "/images/horizon_suite.png",
-      "/images/experiences/oceanfront-suite.png",
-      "/images/experiences/Panoramic-villa-view.png",
+      "/images/horizon_suite.webp",
+      "/images/experiences/oceanfront-suite.webp",
+      "/images/experiences/Panoramic-villa-view.webp",
     ],
     details: ["King bed", "Private terrace", "Ocean view"],
     amenities: [
@@ -47,11 +47,11 @@ export const rooms: Room[] = [
     shortDescription: "Two-bedroom residence with open living, curated art, and indoor-outdoor flow.",
     longDescription: "Ideal for families or small groups, the Cove Residence blends the privacy of a private home with the services of a luxury villa. This two-bedroom sanctuary features expansive living spaces that open directly onto a private garden and plunge pool. Curated local artwork and contemporary design elements create an atmosphere of sophisticated calm, perfect for extended stays and shared memories.",
     rate: "From $720/night",
-    image: "/images/Cove_Residence.png",
+    image: "/images/Cove_Residence.webp",
     gallery: [
-      "/images/Cove_Residence.png",
-      "/images/experiences/villa-exterior-sunlit.png",
-      "/images/experiences/elegant-dining.png",
+      "/images/Cove_Residence.webp",
+      "/images/experiences/villa-exterior-sunlit.webp",
+      "/images/experiences/elegant-dining.webp",
     ],
     details: ["Two suites", "Chef-ready pantry", "Plunge pool"],
     amenities: [
@@ -74,11 +74,11 @@ export const rooms: Room[] = [
     shortDescription: "A serene retreat wrapped in tropical gardens, ideal for slow mornings.",
     longDescription: "Tucked away in the most secluded corner of the estate, the Garden Pavilion is a sanctuary for those seeking absolute tranquility. Surrounded by lush tropical greenery and the soft scent of jasmine, this pavilion offers a peaceful escape from the world. The design emphasizes natural materials and soft textures, featuring an outdoor shower and a private lounge deck perfect for meditation or reading.",
     rate: "From $390/night",
-    image: "/images/Garden_Pavilion.png",
+    image: "/images/Garden_Pavilion.webp",
     gallery: [
-      "/images/Garden_Pavilion.png",
-      "/images/experiences/spa-wellness-pavilion.png",
-      "/images/experiences/infinity-pool-dusk.png",
+      "/images/Garden_Pavilion.webp",
+      "/images/experiences/spa-wellness-pavilion.webp",
+      "/images/experiences/infinity-pool-dusk.webp",
     ],
     details: ["Queen bed", "Garden lounge", "Outdoor shower"],
     amenities: [

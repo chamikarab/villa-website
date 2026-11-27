@@ -13,7 +13,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="relative h-[60vh] w-full overflow-hidden">
         <Image
-          src="/images/experiences/villa-exterior-sunlit.png"
+          src="/images/experiences/villa-exterior-sunlit.webp"
           alt="Contact Azure Dunes"
           fill
           className="object-cover"

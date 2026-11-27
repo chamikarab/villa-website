@@ -14,7 +14,7 @@ export default function GalleryPage() {
       {/* Hero Section */}
       <section className="relative h-[60vh] w-full overflow-hidden">
         <Image
-          src="/images/gallery-hero.png"
+          src="/images/gallery-hero.webp"
           alt="Azure Dunes Collection"
           fill
           className="object-cover"
